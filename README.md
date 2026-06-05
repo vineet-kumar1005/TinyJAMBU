@@ -7,7 +7,7 @@ This repository contains the RTL (Register Transfer Level) design and a comprehe
 ## Features
 
 * **High Performance:** Utilizes a 32-bit parallelized Non-Linear Feedback Shift Register (NLFSR). This reduces the permutation cycle count by 32x compared to a bit-serial implementation (e.g., 1024 steps complete in 32 clock cycles).
-* **Clean Architecture:** Strict separation of the datapath and control logic (FSM), following VLSI best practices to ensure a clean, glitch-free synthesis without inferred latches.
+* **Clean Architecture:** Strict separation of the datapath and control logic (FSM).
 * **Standard Handshaking:** Uses a standard `ready`/`valid` interface for easy integration into AXI4-Stream wrappers or larger System-on-Chip (SoC) environments.
 * **Partial Block Support:** Natively supports partial final blocks via the `valid_bytes` configuration signal.
 
